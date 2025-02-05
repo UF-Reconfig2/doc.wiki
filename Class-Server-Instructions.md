@@ -1,6 +1,4 @@
-## Server Login and VNC GUI Access 
-Install [RealVNC Viewer](https://www.realvnc.com/en/connect/download/viewer/) on your local computer. You’ll need to create an account and log in after installation. This can be any account, but it probably makes sense to use your UFL account.
-
+## Server Login Instructions
 Install [PuTTY](https://www.putty.org/) (or any other SSH client). If you are running MacOS or Linux, you can skip this step and just use SSH on the terminal. Alternatively, you can use Visual Studio code for SSH and file management. See [the instructions below](#visual-studio-code-setup) for setup instructions.
 
 First, make sure you are on the UF network, e.g., connected using the UF VPN or being on the campus Wi-Fi network. 
@@ -10,7 +8,10 @@ Using SSH, log into `ece-reconfig-host.ad.ufl.edu` using your UFL account. From 
 ssh <account_name>@ece-reconfig-host.ad.ufl.edu
 ```
 
-From the server, run the following command: `vncpasswd`
+## VNC Viewer Setup (GUI)
+Install a VNC viewer on your local computer. Some options are [RealVNC Viewer](https://www.realvnc.com/en/connect/download/viewer/) and [TigerVNC Viewer](https://sourceforge.net/projects/tigervnc/files/stable/1.14.1/). For RealVNC, you'll need to create an account and log in after installation. This can be any account, but it probably makes sense to use your UFL account.
+
+Login to the server [as instructed above](#server-login-instructions), then run the following command: `vncpasswd`
 
 This will ask you to create a password for your VNC session. You can ignore the “view-only” password. 
 
