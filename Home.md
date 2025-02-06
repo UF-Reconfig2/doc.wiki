@@ -1,1 +1,1 @@
-Welcome to the doc wiki!
+See the sidebar for a list of pages.
