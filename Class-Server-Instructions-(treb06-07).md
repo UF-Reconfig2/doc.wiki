@@ -33,6 +33,8 @@ Once the server is running, go back to your machine and open your VNC viewer. Na
 
 Double click the server you just created. Enter your vncserver password when prompted. You should now see a RedHat Desktop. Hit anything on your keyboard and it should bring up a login prompt. Enter your UFL password and you should be connected.
 
+> NOTE: If the resolution or screen size is awkward, I recommend trying TigerVNC Viewer instead of RealVNC Viewer, as it has auto-resolution scaling as you resize the window by default and doesn't require creating an account. Another option is to pass the `-geometry` flag, e.g., `vncserver -geometry 1920x1080`. 
+
 Click on Activities at the top left. This will open a panel with various apps. Select the terminal.
 
 From the terminal, to configure your environment, run `module load rc2`. You should now be able to open Questa, Vivado, and Quartus Prime Pro using the following:
