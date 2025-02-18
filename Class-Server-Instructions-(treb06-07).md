@@ -35,7 +35,7 @@ Double click the server you just created. Enter your vncserver password when pro
 
 Click on Activities at the top left. This will open a panel with various apps. Select the terminal.
 
-From the terminal, to configure your environment, run `ml rc2`. You should now be able to open Questa, Vivado, and Quartus Prime Pro using the following:
+From the terminal, to configure your environment, run `module load rc2`. You should now be able to open Questa, Vivado, and Quartus Prime Pro using the following:
 ```bash
 quartus &
 vivado &
