@@ -35,6 +35,8 @@ Double click the server you just created. Enter your vncserver password when pro
 
 > NOTE: If the resolution or screen size is awkward, I recommend trying TigerVNC Viewer instead of RealVNC Viewer, as it has auto-resolution scaling as you resize the window by default and doesn't require creating an account. Another option is to pass the `-geometry` flag, e.g., `vncserver -geometry 1920x1080`. 
 
+## Configuring Environment to Access Tools
+
 Click on Activities at the top left. This will open a panel with various apps. Select the terminal.
 
 From the terminal, to configure your environment, run `module load rc2`. You should now be able to open Questa, Vivado, and Quartus Prime Pro using the following:
@@ -45,6 +47,14 @@ vsim &
 ```
 
 Make sure to include the “&” so you open each in the background. 
+
+If you want to use Quartus Standard edition instead of Quartus Pro, you can run the following:
+```bash
+# This unloads the quartus_pro module and loads quartus_std
+module load -quartus_pro quartus_std
+```
+
+You may get a warning after running this command, but it should still work. To verify which modules are loaded, you can run `module list`. 
 
 ## Visual Studio Code Setup
 VS Code can used to connect to remote servers via SSH which allows you to edit files remotely as if they were local, and access a terminal shell. To enable this functionality, you must install the `Remote-SSH` extension. Follow the [official documentation](https://code.visualstudio.com/docs/remote/ssh#_installation).
