@@ -48,7 +48,7 @@ source /apps/reconfig/enable_std
 ## Visual Studio Code Setup
 VS Code can used to connect to remote servers via SSH which allows you to edit files remotely as if they were local, and access a terminal shell. 
 
-The newest versions of VS Code no longer support connecting to older Linux servers (like the ECE Linux servers currently are). Thus, you may need to install an older version of VS Code. Version 1.97 worked for me with some warnings about the OS being "old". You can download it at the top of this page: https://code.visualstudio.com/updates/v1_97
+The newest versions of VS Code no longer support connecting to older Linux servers (like the ECE Linux servers currently are). Thus, you may need to install an older version of VS Code. Version 1.98 worked for me with some warnings about the OS being "old". You can download it at the top of this page: https://code.visualstudio.com/updates/v1_98
 
 To enable the remote editing functionality, you must install the `Remote-SSH` extension. Follow the [official documentation](https://code.visualstudio.com/docs/remote/ssh#_installation).
 
