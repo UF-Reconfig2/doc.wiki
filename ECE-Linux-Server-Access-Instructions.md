@@ -1,7 +1,9 @@
 ## Server Login Instructions
-Install [PuTTY](https://www.putty.org/) (or any other SSH client). If you are running MacOS or Linux, you can skip this step and just use SSH on the terminal. Alternatively, you can use Visual Studio code for SSH and file management. See [the instructions below](#visual-studio-code-setup) for setup instructions.
+Make sure your OS has a working SSH client. Most modern operating systems have one built in. For MacOS, this should just be the `Terminal` app. For Linux distributions, the default terminal app should work. For Windows, use `Windows Terminal`. If your OS doesn't have a built-in SSH client, you can download one such as [PuTTY](https://www.putty.org/). 
 
-First, make sure you are on the UF network, e.g., connected using the UF VPN or being on the campus Wi-Fi network. 
+Alternatively, you can use Visual Studio code for SSH and file management. See [the instructions below](#visual-studio-code-setup) for setup instructions. See the notes and caveats at the bottom of this page on using VS Code to access the ECE Linux servers. 
+
+First, **make sure you are on the UF network**, e.g., connected using the UF VPN or being on the campus Wi-Fi network. 
 
 The ECE Linux servers are all accessed through the same hostname: `linux.ece.ufl.edu`
 
@@ -11,7 +13,7 @@ ssh <ufl_username>@linux.ece.ufl.edu
 ```
 
 ## VNC Viewer Setup (GUI)
-Install a VNC viewer on your local computer. Some options are [TigerVNC Viewer](https://sourceforge.net/projects/tigervnc/files/stable/1.14.1/) and [RealVNC Viewer](https://www.realvnc.com/en/connect/download/viewer/). For RealVNC, you have to create an account and log in after installation.
+Install a VNC viewer on your local computer. Some options are [TurboVNC Viewer](https://github.com/TurboVNC/turbovnc/releases/tag/3.2), [TigerVNC Viewer](https://sourceforge.net/projects/tigervnc/files/stable/1.14.1/) and [RealVNC Viewer](https://www.realvnc.com/en/connect/download/viewer/). For RealVNC, you may have to create an account and log in after installation.
 
 Login to the server [as instructed above](#server-login-instructions), then run the following command: `vncpasswd`
 
@@ -25,7 +27,7 @@ Once the server is running, go back to your local machine and open your VNC view
 
 For RealVNC Viewer, double click the server you just created. Enter your vncserver password when prompted. You should now see a RedHat Desktop.
 
-> NOTE: If the resolution or screen size is awkward, I recommend trying TigerVNC Viewer instead of RealVNC Viewer, as it has auto-resolution scaling as you resize the window by default and doesn't require creating an account. Another option is to pass the `-geometry` flag, e.g., `vncserver -geometry 1920x1080`. 
+> NOTE: If the resolution or screen size is awkward, I recommend trying TurboVNC Viewer or TigerVNC Viewer instead of RealVNC Viewer, as they have auto-resolution scaling as you resize the window by default and doesn't require creating an account. Another option is to pass the `-geometry` flag, e.g., `vncserver -geometry 1920x1080`. 
 
 ## Configuring Environment to Access Tools
 
