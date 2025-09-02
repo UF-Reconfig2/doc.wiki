@@ -2,7 +2,7 @@ If you don't want to use HTTPS authentication with Personal Access Tokens (PATs)
 
 ## Check for Existing SSH Key
 
-If you have used the server before, an SSH key may already exist. Follow [these instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/checking-for-existing-ssh-keys?platform=linux) to check for an existing key.
+If you have used the server before, an SSH key may already exist. Follow [these instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/checking-for-existing-ssh-keys?platform=linux) to check for an existing key. Make sure you select the correct operating system at the top for relevant instructions. 
 
 If you already have a key, skip the following section and go to [adding it to your GitHub account](#add-ssh-key-to-your-github-account).
 
