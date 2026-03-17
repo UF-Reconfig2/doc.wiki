@@ -1,6 +1,6 @@
 The following steps outline the configuration of the TerosHDL extension within VS Code to format and lint SystemVerilog code using Verible and Verilator, respectively. 
 
-The paths to Verible and Verilator may be different, depending on which server you are using. The instructions below will assume you are using treb06/treb07 servers. 
+The paths to Verible and Verilator may be different, depending on which server you are using. The instructions below will assume you are using ECE servers. 
 
 ## Instructions
 
