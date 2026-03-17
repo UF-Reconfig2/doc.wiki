@@ -19,8 +19,8 @@ Configure the settings as follows.
 - Select the `Formatter -> Verible` settings tab. In the "Extra args" field, enter the following:
   - `--indentation_spaces=4 --column_limit=110 --named_parameter_alignment=align --named_port_alignment=align --port_declarations_alignment=align --module_net_variable_alignment=align --formal_parameters_alignment=infer --module_net_variable_alignment=infer`
 - Select the `Linter settings` tab. Set `Verilog/SV linter` to `Verilator`. 
-- Select the `Tools -> Verible` tab. Set the installation path to `/tools/verible/0.0-3927/bin`
-- Select the `Tools -> Verilator` tab. Set the installation path to `/tools/verilator/5.032/bin`
+- Select the `Tools -> Verible` tab. Set the installation path to `/apps/reconfig/tools/verible/current/bin`
+- Select the `Tools -> Verilator` tab. Set the installation path to `/apps/reconfig/tools/verilator/current/bin`
 
 Finally, at the bottom, select `Apply and close`. You may get some output at the bottom of your VS Code window saying some checks failed, but as long as Verible and Verilator checks passed, then they should work. 
 
